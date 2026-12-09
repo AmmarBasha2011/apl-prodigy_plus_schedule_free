@@ -1,20 +1,20 @@
 {
-  "name": "prodigy_plus_schedule_free",
-  "package": "prodigy-plus-schedule-free",
-  "version": "1.0.0",
-  "title": "مكتبة prodigy_plus_schedule_free — مكتبة prodigyplus للغة APL للغة APL",
-  "description": "مكتبة prodigyplus للغة APL. كلمات عربية للغة APL تلف حزمة prodigyplus.",
-  "entry": "prodigy_plus_schedule_free_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "prodigy-plus-schedule-free"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "prodigy_plus_schedule_free"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-prodigy_plus_schedule_free"
+ "name": "prodigy_plus_schedule_free",
+ "package": "prodigy-plus-schedule-free",
+ "version": "1.0.0",
+ "title": "مكتبة prodigy_plus_schedule_free للغة APL",
+ "description": "مكتبة prodigyplus للغة APL. كلمات عربية للغة APL تلف حزمة prodigyplus.",
+ "entry": "prodigy_plus_schedule_free_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "prodigy-plus-schedule-free"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "prodigy_plus_schedule_free"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-prodigy_plus_schedule_free"
 }
